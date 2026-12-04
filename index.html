@@ -54,12 +54,21 @@ bdi{unicode-bidi:isolate}
 .qr-card.pay-card img{max-width:240px}
 [hidden]{display:none!important}
 @media(min-width:560px){.qr-grid{grid-template-columns:1fr 1fr}}
-.cat-grid{display:grid;grid-template-columns:1fr;gap:12px;margin-top:12px}
-.cat-card{display:block;border:1px solid #eae9ea;border-radius:14px;padding:16px 18px;text-decoration:none;background:#fff}
-.cat-card h3{margin:0;font-size:18px;color:#251f21}
-.cat-card p{margin:4px 0 8px;color:#585254;font-size:14px}
-.cat-card span{color:#a5832f;font-size:14px;font-weight:600}
-@media(min-width:560px){.cat-grid{grid-template-columns:1fr 1fr}}
+.door{position:relative;margin:18px 0 0;padding:34px 22px;border-radius:8px;border:7px solid #33200f;background:repeating-linear-gradient(90deg,rgba(0,0,0,.16) 0 2px,transparent 2px 16px),linear-gradient(180deg,#6b4527,#4a2f1a 55%,#3a2413);box-shadow:inset 0 0 60px rgba(0,0,0,.6),0 12px 26px rgba(0,0,0,.28);display:flex;align-items:center;justify-content:center;min-height:215px}
+.door::before{content:"";position:absolute;inset:16px;border:2px solid rgba(201,162,74,.28);border-radius:4px;box-shadow:inset 0 0 26px rgba(0,0,0,.5);pointer-events:none}
+.door::after{content:"";position:absolute;inset-inline-start:14px;top:50%;transform:translateY(-50%);width:13px;height:13px;border-radius:50%;background:radial-gradient(circle at 35% 35%,#f0d692,#9a7a2a);box-shadow:0 2px 5px rgba(0,0,0,.6)}
+.btn-door{position:relative;z-index:1;display:inline-block;background:linear-gradient(#d9b25c,#c9a24a);color:#14100a;font-weight:700;font-size:22px;line-height:1.2;padding:20px 48px;border-radius:8px;text-decoration:none;border:2px solid #f0d692;box-shadow:0 10px 22px rgba(0,0,0,.5)}
+.shelves{display:grid;gap:28px;margin-top:32px}
+.shelf-books{display:flex;align-items:flex-end;justify-content:center;gap:7px;padding:0 6px}
+.spine{width:15px;border-radius:2px 2px 0 0;background:linear-gradient(180deg,#4a3a2a,#2e2318);box-shadow:inset -2px 0 0 rgba(0,0,0,.35)}
+.spine.g{background:linear-gradient(180deg,#8a6a2a,#5d4519)}
+.spine.r{background:linear-gradient(180deg,#6b3a2a,#43241a)}
+.book{width:120px;min-height:152px;border-radius:3px;padding:12px 10px;display:flex;flex-direction:column;justify-content:space-between;text-align:center;background:linear-gradient(160deg,#241f1b,#171310);color:#f4efe6;border-inline-start:5px solid #c9a24a;box-shadow:0 8px 16px rgba(0,0,0,.3)}
+.book b{font-size:12.5px;font-weight:600;line-height:1.55}
+.book span{font-size:11px;color:#c9a24a;margin-top:6px}
+.shelf-plank{height:13px;border-radius:3px;background:linear-gradient(#8a5a34,#5a3a22);box-shadow:0 8px 14px rgba(0,0,0,.22)}
+.shelf-cap{font-size:13px;color:#8a8285;margin:9px 0 0;text-align:center}
+@media(min-width:560px){.shelves{grid-template-columns:1fr 1fr;gap:30px}}
 @media(min-width:768px){.hero{padding:48px 40px 40px}h1{font-size:44px}.btn{flex:0 0 auto;min-width:200px}.wrap{padding:32px 16px}}
 </style>
 </head>
@@ -94,13 +103,34 @@ bdi{unicode-bidi:isolate}
 
   <section class="s" id="posts">
     <h2>معلومة قانونية مفيدة</h2>
-    <p>مدونة قصيرة داخل الموقع: معلومة قانونية عملية، مقسّمة على ثلاث أبواب.</p>
-    <div class="cat-grid">
-      <a class="cat-card" href="blog-jinai.html"><h3>معلومة الجنائي</h3><p>الجرائم والجنح والجنايات: حقوق المتهم والمجني عليه، والخطوات العملية.</p><span>منشور واحد · افتح الباب ←</span></a>
-      <a class="cat-card" href="blog-madani.html"><h3>معلومة المدني</h3><p>المعاملات المدنية والعقود والتعويض وقضايا العمل.</p><span>منشور واحد · افتح الباب ←</span></a>
-      <a class="cat-card" href="blog-shorakat.html"><h3>معلومة الشركات</h3><p>تأسيس الشركات والعقود التجارية والشكل القانوني للنشاط.</p><span>لسه فاضية · افتح الباب ←</span></a>
+    <p>مدونة قصيرة داخل الموقع: معلومة قانونية عملية.</p>
+    <div class="door">
+      <a class="btn-door" href="blog.html">ادخل المدونة</a>
     </div>
-    <div class="actions" style="justify-content:flex-start;margin-top:16px"><a class="btn gold" href="blog.html">ادخل المدونة</a></div>
+    <div class="shelves">
+      <div class="shelf">
+        <div class="shelf-books">
+          <div class="spine" style="height:116px"></div>
+          <div class="spine g" style="height:140px"></div>
+          <div class="book"><b>الوسيط في شرح القانون المدني</b><span>عبد الرازق السنهوري</span></div>
+          <div class="spine r" style="height:128px"></div>
+          <div class="spine" style="height:104px"></div>
+        </div>
+        <div class="shelf-plank"></div>
+        <p class="shelf-cap">موسوعة القانون المدني</p>
+      </div>
+      <div class="shelf">
+        <div class="shelf-books">
+          <div class="spine g" style="height:110px"></div>
+          <div class="spine" style="height:136px"></div>
+          <div class="book"><b>شرح قانون العقوبات</b><span>محمود نجيب حسني</span></div>
+          <div class="spine" style="height:124px"></div>
+          <div class="spine r" style="height:112px"></div>
+        </div>
+        <div class="shelf-plank"></div>
+        <p class="shelf-cap">موسوعة القانون الجنائي</p>
+      </div>
+    </div>
   </section>
 
   <section class="s">
