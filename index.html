@@ -44,6 +44,16 @@ p{margin:0 0 14px;color:#4a4345}
 .note strong{display:block;color:#251f21}
 footer{padding:32px 8px 24px;color:#585254;font-size:13px}
 bdi{unicode-bidi:isolate}
+.qr-grid{display:grid;grid-template-columns:1fr;gap:14px;margin-top:8px}
+.qr-card{border:1px solid #eae9ea;border-radius:14px;padding:16px;text-align:center;background:#fff}
+.qr-card img{width:100%;max-width:220px;height:auto;display:block;margin:0 auto 10px;border-radius:8px}
+.qr-card h3{margin:0;font-size:17px}
+.qr-card p{margin:2px 0 0;color:#585254;font-size:14px}
+.qr-card .pay{color:#251f21;font-weight:600;font-size:15px;margin-top:6px}
+.qr-card.pay-card{grid-column:1/-1}
+.qr-card.pay-card img{max-width:240px}
+[hidden]{display:none!important}
+@media(min-width:560px){.qr-grid{grid-template-columns:1fr 1fr}}
 @media(min-width:768px){.hero{padding:48px 40px 40px}h1{font-size:44px}.btn{flex:0 0 auto;min-width:200px}.wrap{padding:32px 16px}}
 </style>
 </head>
@@ -105,6 +115,34 @@ bdi{unicode-bidi:isolate}
     <div class="actions" style="justify-content:flex-start">
       <a class="btn gold" href="https://wa.me/201021535657">تواصل على واتساب</a>
       <a class="btn dark" href="https://www.facebook.com/share/1Kj5dNvMph/" rel="noopener">صفحة الفيسبوك</a>
+    </div>
+  </section>
+
+  <section class="s" id="qr">
+    <h2>تواصل ودفع بالباركود</h2>
+    <p>صوّر الباركود بكاميرا الموبايل، وهيفتح على طول.</p>
+    <div class="qr-grid">
+      <article class="qr-card pay-card" id="qr-instapay">
+        <img src="qr-instapay.jpg" alt="باركود إنستاباي للدفع" loading="lazy">
+        <h3>إنستاباي</h3>
+        <p><bdi lang="en">jopaaa999@instapay</bdi></p>
+        <p class="pay">ادفع هنا</p>
+      </article>
+      <article class="qr-card">
+        <a href="https://wa.me/201021535657"><img src="qr-whatsapp.png" alt="باركود واتساب: 01021535657" loading="lazy"></a>
+        <h3>واتساب</h3>
+        <p><bdi dir="ltr">01021535657</bdi></p>
+      </article>
+      <article class="qr-card">
+        <a href="https://www.facebook.com/share/1Kj5dNvMph/" rel="noopener"><img src="qr-facebook.png" alt="باركود صفحة الفيسبوك" loading="lazy"></a>
+        <h3>فيسبوك</h3>
+        <p>صفحة الفيسبوك</p>
+      </article>
+      <article class="qr-card">
+        <a href="https://hussien-elzayet.github.io/"><img src="qr-site.png" alt="باركود الموقع" loading="lazy"></a>
+        <h3>الموقع</h3>
+        <p><bdi lang="en">hussien-elzayet.github.io</bdi></p>
+      </article>
     </div>
   </section>
 
